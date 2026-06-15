@@ -1,0 +1,11 @@
+{
+    "id": "st-hex-triplets-decoder",
+    "name": "Hex Triplets Decoder",
+    "display_name": "Hex Triplet Decoder",
+    "version": "1.0.0",
+    "description": "한글 3바이트 헥사로 깨짐 현상을 한글로 복원합니다.",
+    "author": "LocalDev",
+    "js": "index.js",
+    "css": "",
+    "requires": []
+}
